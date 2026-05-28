@@ -1,0 +1,19 @@
+"categories": [
+	{
+		"id": 1, 
+		"name": "signature"
+	},
+	{
+  		"id": 2,
+  		"name": "initials"
+	},
+	{
+  		"id": 3,
+  		"name": "redaction"
+	},
+	{
+  		"id": 4,
+		"name": "date"
+	}
+]
+

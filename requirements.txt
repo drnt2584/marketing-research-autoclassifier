@@ -1,0 +1,17 @@
+# Core
+numpy>=1.26
+pandas>=2.0
+
+# Heuristic baseline (sig_opencv_tesseract.py)
+opencv-python>=4.9
+pytesseract>=0.3.10
+scikit-learn>=1.3
+
+# Deep-learning detector (sig_fasterrcnn.py)
+torch>=2.3
+torchvision>=0.18
+Pillow>=10.0
+
+# Note: pytesseract requires the Tesseract OCR binary on the system.
+#   macOS:  brew install tesseract
+#   Linux:  apt install tesseract-ocr

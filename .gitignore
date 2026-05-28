@@ -1,0 +1,33 @@
+# macOS / IDE
+.DS_Store
+._*
+Thumbs.db
+.vs/
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ----------------------------------------------------------------
+# Bulk training data — KEPT OUT of the repo (~766 MB total)
+# (sample_images/ ships in its place — ~5 MB, 15 representative files)
+# ----------------------------------------------------------------
+text-extractor/images/
+text-extractor/processed_images/
+text-extractor/yolo_labels/
+text-extractor/newtest/
+
+# Create ML project — references local paths to the bulk image folder.
+# The trained .mlmodel is shipped separately under models/.
+MarketingAsset_Classifier/
+
+# Empty placeholder folder that wouldn't delete
+text-extractor/sig.py/
